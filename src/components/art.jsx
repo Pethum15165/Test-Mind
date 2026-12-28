@@ -1,0 +1,35 @@
+export const SavingsJar = () => (
+  <>
+    <circle className="soft" cx="180" cy="80" r="66"/><path className="ln" d="M40 132H320"/><rect className="paper ln" x="138" y="52" width="84" height="80" rx="18"/><rect className="cyan ln" x="146" y="38" width="68" height="16" rx="6"/><circle className="gold ln" cx="160" cy="114" r="13"/><circle className="ln" cx="160" cy="114" r="7.2"/><circle className="gold ln" cx="188" cy="114" r="13"/><circle className="ln" cx="188" cy="114" r="7.2"/><circle className="gold ln" cx="174" cy="92" r="13"/><circle className="ln" cx="174" cy="92" r="7.2"/><circle className="gold ln" cx="202" cy="95" r="13"/><circle className="ln" cx="202" cy="95" r="7.2"/><g className="m-drop"><circle className="gold ln" cx="180" cy="19" r="12"/><circle className="ln" cx="180" cy="19" r="6.6"/></g><rect className="gold ln" x="62" y="122" width="40" height="10" rx="5"/><rect className="gold ln" x="62" y="112" width="40" height="10" rx="5"/><rect className="gold ln" x="62" y="102" width="40" height="10" rx="5"/><rect className="gold ln" x="258" y="122" width="40" height="10" rx="5"/><rect className="gold ln" x="258" y="112" width="40" height="10" rx="5"/><rect className="gold ln" x="258" y="102" width="40" height="10" rx="5"/><rect className="gold ln" x="258" y="92" width="40" height="10" rx="5"/><rect className="gold ln" x="258" y="82" width="40" height="10" rx="5"/><g className="m-twinkle"><path className="ln" d="M93 48h14M100 41v14"/></g><g className="m-twinkle" style={{ animationDelay: '1.2s' }}><path className="ln" d="M255 40h14M262 33v14"/></g>
+  </>
+)
+
+export const FlyingMoney = () => (
+  <>
+    <circle className="soft" cx="170" cy="82" r="66"/><path className="ln" d="M40 132H320"/><rect className="coral ln" x="92" y="62" width="128" height="70" rx="12"/><path className="paper ln" d="M168 84h62v28h-62a14 14 0 0 1 0-28z"/><circle className="gold ln" cx="172" cy="98" r="6"/><g className="m-fly"><g transform="rotate(-18 236 48)"><rect className="mint ln" x="212" y="34" width="50" height="28" rx="4"/><circle className="ln" cx="237" cy="48" r="7"/></g></g><g className="m-fly" style={{ animationDelay: '0.8s' }}><g transform="rotate(14 296 28)"><rect className="mint ln" x="274" y="17" width="42" height="23" rx="4"/><circle className="ln" cx="295" cy="28" r="6"/></g></g><path className="ln dash" d="M196 60q10-26 32-22M258 34q10-12 22-8"/><g className="m-bob"><circle className="gold ln" cx="62" cy="104" r="11"/><circle className="ln" cx="62" cy="104" r="6.1"/></g><g className="m-bob" style={{ animationDelay: '1.5s' }}><circle className="gold ln" cx="276" cy="108" r="11"/><circle className="ln" cx="276" cy="108" r="6.1"/></g>
+  </>
+)
+
+export const Inflation = () => (
+  <>
+    <circle className="soft" cx="180" cy="80" r="66"/><path className="ln" d="M40 132H320"/><path className="ln" d="M112 90q0-34 26-34t26 34"/><circle className="mint ln" cx="124" cy="86" r="13"/><rect className="gold ln" x="138" y="68" width="18" height="30" rx="4"/><path className="cyan ln" d="M92 92h92l-12 40h-68z"/><path className="ln" d="M118 102v20M138 102v20M158 102v20"/><g className="m-bob"><ellipse className="coral ln" cx="248" cy="46" rx="30" ry="34"/><path className="ln" d="M248 80q-12 18 2 30t-4 22"/><path className="ln" d="M248 62V32M237 43l11-11 11 11"/><g className="m-twinkle"><path className="ln" d="M59 52h14M66 45v14"/></g></g><g className="m-twinkle" style={{ animationDelay: '1.2s' }}><path className="ln" d="M303 86h14M310 79v14"/></g>
+  </>
+)
+
+export const Assets = () => (
+  <>
+    <circle className="soft" cx="180" cy="80" r="66"/><path className="ln" d="M40 132H320"/><rect className="paper ln" x="130" y="72" width="86" height="60"/><path className="coral ln" d="M120 76l53-46 53 46z"/><rect className="cyan ln" x="162" y="98" width="24" height="34" rx="3"/><rect className="gold ln" x="138" y="86" width="17" height="17"/><rect className="gold ln" x="192" y="86" width="17" height="17"/><path className="ln" d="M82 132V96"/><g className="m-sway"><circle className="mint ln" cx="82" cy="78" r="26"/></g><rect className="gold ln" x="246" y="122" width="40" height="10" rx="5"/><rect className="gold ln" x="246" y="112" width="40" height="10" rx="5"/><rect className="gold ln" x="246" y="102" width="40" height="10" rx="5"/><rect className="gold ln" x="246" y="92" width="40" height="10" rx="5"/><g className="m-bob"><circle className="gold ln" cx="266" cy="66" r="13"/><circle className="ln" cx="266" cy="66" r="7.2"/></g><g className="m-twinkle"><path className="ln" d="M277 34h14M284 27v14"/></g>
+  </>
+)
+
+export const ProfitLoss = () => (
+  <>
+    <rect className="paper ln" x="78" y="20" width="204" height="112" rx="14"/><g className="m-grow"><rect className="mint ln" x="102" y="86" width="24" height="30" rx="4"/></g><g className="m-grow" style={{ animationDelay: '0.25s' }}><rect className="coral ln" x="138" y="98" width="24" height="18" rx="4"/></g><g className="m-grow" style={{ animationDelay: '0.5s' }}><rect className="mint ln" x="174" y="70" width="24" height="46" rx="4"/></g><g className="m-grow" style={{ animationDelay: '0.75s' }}><rect className="coral ln" x="210" y="90" width="24" height="26" rx="4"/></g><g className="m-grow" style={{ animationDelay: '1.0s' }}><rect className="mint ln" x="246" y="52" width="20" height="64" rx="4"/></g><path className="ln" d="M98 116h172M104 70l46-10 34 8 68-34M238 33h15v15"/><g className="m-bob"><circle className="gold ln" cx="52" cy="110" r="15"/><circle className="ln" cx="52" cy="110" r="8.2"/></g><g className="m-bob" style={{ animationDelay: '1.5s' }}><circle className="gold ln" cx="312" cy="46" r="15"/><circle className="ln" cx="312" cy="46" r="8.2"/></g>
+  </>
+)
+
+export const Growth = () => (
+  <>
+    <circle className="soft" cx="180" cy="80" r="66"/><path className="ln" d="M40 132H320"/><rect className="gold ln" x="98" y="122" width="40" height="10" rx="5"/><rect className="gold ln" x="98" y="112" width="40" height="10" rx="5"/><rect className="gold ln" x="160" y="122" width="40" height="10" rx="5"/><rect className="gold ln" x="160" y="112" width="40" height="10" rx="5"/><rect className="gold ln" x="160" y="102" width="40" height="10" rx="5"/><rect className="gold ln" x="160" y="92" width="40" height="10" rx="5"/><rect className="gold ln" x="222" y="122" width="40" height="10" rx="5"/><rect className="gold ln" x="222" y="112" width="40" height="10" rx="5"/><rect className="gold ln" x="222" y="102" width="40" height="10" rx="5"/><rect className="gold ln" x="222" y="92" width="40" height="10" rx="5"/><rect className="gold ln" x="222" y="82" width="40" height="10" rx="5"/><rect className="gold ln" x="222" y="72" width="40" height="10" rx="5"/><path className="ln" d="M180 92V50"/><g className="m-sway"><path className="mint ln" d="M180 68q-32 2-34-26 30-2 34 26zM180 56q2-30 34-30 0 30-34 30z"/></g><circle className="gold ln" cx="84" cy="44" r="17"/><g className="m-pulse"><path className="ln" d="M84 16v-6M58 44h-7M66 26l-5-5M102 26l5-5"/></g><g className="m-twinkle"><path className="ln" d="M285 36h14M292 29v14"/></g>
+  </>
+)
